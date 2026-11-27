@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CYBORG — a responsive, cyborg-themed landing page. Human. Machine. Evolved. Built for Techfest 2026-27, IIT Bombay.">
+  <title>CYBORG — Human. Machine. Evolved.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="CYBORG home">
+        <span class="logo-mark" aria-hidden="true">◉</span>
+        CYBORG<span class="logo-slash">//</span><span class="logo-sub">2099</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#augmentations">Augmentations</a></li>
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#evolution">Evolution</a></li>
+        <li><a href="#showcase">Models</a></li>
+        <li><a href="#demo">Live Demo</a></li>
+      </ul>
+      <a class="btn btn-small" href="#techfest">Techfest 2026–27</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> TECHFEST 2026–27 &nbsp;•&nbsp; IIT BOMBAY &nbsp;•&nbsp; SYSTEM ONLINE</p>
+        <h1>HUMAN.<br><span class="accent">MACHINE.</span><br>EVOLVED.</h1>
+        <p class="lead">The cyborg is not the end of being human. It is the next upgrade — sharper senses, stronger limbs, and a mind connected to the machine, without losing what makes us human.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#augmentations">Explore Augmentations →</a>
+          <a class="btn btn-ghost" href="#demo">Try the Interface</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Reaction time</dt><dd>0.02<span>s</span></dd></div>
+          <div><dt>Neural link</dt><dd>99.9<span>%</span></dd></div>
+          <div><dt>Models</dt><dd>03</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Cyborg head illustration">
+        <div class="hud hud-tl">NEURAL LINK <strong>ACTIVE</strong></div>
+        <div class="hud hud-tr">CORE TEMP <strong>36.6°C</strong></div>
+        <div class="hud hud-bl">POWER <strong id="heroPowerReadout">78%</strong></div>
+        <div class="hud hud-br">MODE <strong>STANDARD</strong></div>
+        <svg class="cyborg-svg" viewBox="0 0 400 400" role="img" aria-label="Stylised cyborg head with glowing eye and circuit lines">
+          <defs>
+            <linearGradient id="faceGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0e2233"/>
+              <stop offset="1" stop-color="#060b14"/>
+            </linearGradient>
+            <linearGradient id="eyeGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#00e5ff"/>
+              <stop offset="1" stop-color="#ff2e88"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring ring-outer" cx="200" cy="200" r="172" fill="none"/>
+          <circle class="ring ring-mid" cx="200" cy="200" r="148" fill="none"/>
+          <circle cx="200" cy="200" r="128" fill="#081220" stroke="#12324a" stroke-width="1"/>
+          <!-- face plate -->
+          <path d="M118 138 L282 138 L264 282 Q200 306 136 282 Z" fill="url(#faceGrad)" stroke="#00e5ff" stroke-width="2"/>
+          <path d="M118 138 L282 138 L274 178 L126 178 Z" fill="#0b1c2e"/>
+          <!-- visor / eye -->
+          <rect x="138" y="192" width="124" height="30" rx="15" fill="#020610" stroke="#00e5ff" stroke-width="1.5"/>
+          <rect class="eye" x="150" y="200" width="100" height="14" rx="7" fill="url(#eyeGrad)"/>
+          <circle cx="200" cy="207" r="5" fill="#ffffff"/>
+          <!-- jaw + mouth grille -->
+          <path d="M168 248 L232 248 M176 262 L224 262 M186 276 L214 276" stroke="#3a5a75" stroke-width="3" stroke-linecap="round"/>
+          <!-- circuit lines -->
+          <path d="M136 282 L112 312 M264 282 L288 312 M200 306 L200 336" stroke="#00e5ff" stroke-width="1.5" opacity=".7"/>
+          <circle cx="112" cy="312" r="5" fill="#00e5ff"/>
+          <circle cx="288" cy="312" r="5" fill="#ff2e88"/>
+          <circle cx="200" cy="336" r="5" fill="#00e5ff"/>
+          <path d="M150 150 L150 178 M250 150 L250 178" stroke="#ff2e88" stroke-width="1.5" opacity=".8"/>
+          <!-- side nodes -->
+          <rect x="104" y="196" width="10" height="34" rx="3" fill="#0e2233" stroke="#00e5ff"/>
+          <rect x="286" y="196" width="10" height="34" rx="3" fill="#0e2233" stroke="#ff2e88"/>
+        </svg>
+        <div class="scanline" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>NEURAL INTERFACE ✦ BIONIC VISION ✦ EXO-SKELETON ✦ BIO-SENSORS ✦ MEMORY CORE ✦&nbsp;</span>
+        <span>NEURAL INTERFACE ✦ BIONIC VISION ✦ EXO-SKELETON ✦ BIO-SENSORS ✦ MEMORY CORE ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 — WHAT IS A CYBORG?</p>
+        <h2>Part human.<br>Part machine.<br><span class="accent">Fully alive.</span></h2>
+      </div>
+      <div class="two-col">
+        <div class="reveal">
+          <p class="body-large">A cyborg is a being whose body is extended by technology — not replaced by it. A pacemaker, a prosthetic limb, a cochlear implant: each one is already a small step toward the same idea.</p>
+          <p>This page imagines the next step. Technology that listens to the body, learns from it, and responds in real time — built to restore ability first, and to extend it second.</p>
+          <ul class="check-list">
+            <li><strong>Restore</strong> — movement, sight, hearing and memory.</li>
+            <li><strong>Extend</strong> — strength, precision and perception.</li>
+            <li><strong>Protect</strong> — the person stays in control, always.</li>
+          </ul>
+        </div>
+        <div class="panel reveal" aria-label="Cyborg principles">
+          <div class="panel-row"><span>01</span><div><h3>Human first</h3><p>Every upgrade serves the person wearing it.</p></div></div>
+          <div class="panel-row"><span>02</span><div><h3>Real-time feedback</h3><p>Sensors read the body 1,000 times a second.</p></div></div>
+          <div class="panel-row"><span>03</span><div><h3>Fail-safe by design</h3><p>If the system fails, the human still works.</p></div></div>
+          <div class="panel-row"><span>04</span><div><h3>Built to be repaired</h3><p>Modular parts. No sealed black boxes.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUGMENTATIONS ===== -->
+    <section class="section container" id="augmentations">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 — AUGMENTATIONS</p>
+        <h2>Six systems.<br><span class="accent">One body.</span></h2>
+        <p class="section-sub">Hover or tap a card. Each system works alone — together, they work as one.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">◈</div><h3>Neural Interface</h3><p>Think it, and it happens. Brain signals become movement, text and commands — no keyboard, no delay.</p><p class="card-tag">LATENCY 0.02s</p></article>
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">◎</div><h3>Bionic Vision</h3><p>See heat, distance and detail the naked eye misses. Night vision, zoom and overlay, switched on by thought.</p><p class="card-tag">ZOOM ×12</p></article>
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">✦</div><h3>Cyber Limbs</h3><p>Arms and legs that feel pressure, temperature and texture — and move with natural, human timing.</p><p class="card-tag">GRIP 120 kg</p></article>
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">⬡</div><h3>Exo-Skeleton</h3><p>A lightweight frame that carries the load, so the body carries the idea. Lift more, tire less.</p><p class="card-tag">LIFT +300%</p></article>
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">♥</div><h3>Bio-Sensors</h3><p>Heart, oxygen, stress and fatigue — monitored continuously, with a warning before the body asks for one.</p><p class="card-tag">24 / 7 MONITORING</p></article>
+        <article class="card reveal"><div class="card-icon" aria-hidden="true">▣</div><h3>Memory Core</h3><p>A secure backup for what matters: faces, names, routes and skills, recalled exactly when you need them.</p><p class="card-tag">ENCRYPTED</p></article>
+      </div>
+    </section>
+
+    <!-- ===== SYSTEMS / STATS ===== -->
+    <section class="section container" id="systems">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 — SYSTEM STATUS</p>
+        <h2>Numbers that<br><span class="accent">earn trust.</span></h2>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat"><p class="stat-num"><span class="counter" data-target="1000">0</span><span class="unit">/sec</span></p><p class="stat-label">Sensor readings</p><div class="bar"><span style="width:92%"></span></div></div>
+        <div class="stat"><p class="stat-num"><span class="counter" data-target="99">0</span><span class="unit">.9%</span></p><p class="stat-label">Neural link accuracy</p><div class="bar"><span style="width:99%"></span></div></div>
+        <div class="stat"><p class="stat-num"><span class="counter" data-target="72">0</span><span class="unit"> hrs</span></p><p class="stat-label">Battery life, standard use</p><div class="bar"><span style="width:72%"></span></div></div>
+        <div class="stat"><p class="stat-num"><span class="counter" data-target="12">0</span><span class="unit"> ms</span></p><p class="stat-label">Response to danger</p><div class="bar"><span style="width:88%"></span></div></div>
+      </div>
+      <p class="fineprint reveal">Figures are concept values for this design concept, shown to illustrate the interface — not claims about a real medical device.</p>
+    </section>
+
+    <!-- ===== EVOLUTION ===== -->
+    <section class="section container" id="evolution">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 — EVOLUTION</p>
+        <h2>From idea<br><span class="accent">to interface.</span></h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal"><span class="tl-year">1960</span><h3>The word is born</h3><p>“Cyborg” — cybernetic organism — is coined: a human enhanced to survive new environments.</p></li>
+        <li class="reveal"><span class="tl-year">1980s–2000s</span><h3>Restoration first</h3><p>Cochlear implants, pacemakers and advanced prosthetics restore hearing, heartbeat and movement.</p></li>
+        <li class="reveal"><span class="tl-year">2020s</span><h3>Brain meets machine</h3><p>Neural interfaces move from labs to trials, letting thought control cursors, arms and speech.</p></li>
+        <li class="reveal"><span class="tl-year">Next</span><h3>The everyday cyborg</h3><p>Augmentation becomes personal, repairable and chosen — designed around the human, not the machine.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== SHOWCASE ===== -->
+    <section class="section container" id="showcase">
+      <div class="section-head reveal">
+        <p class="eyebrow">05 — MODELS</p>
+        <h2>Choose your<br><span class="accent">configuration.</span></h2>
+        <p class="section-sub">Tap a model to see its spec. This is the part to show in your demo recording.</p>
+      </div>
+      <div class="showcase reveal">
+        <div class="model-tabs" role="tablist" aria-label="Cyborg models">
+          <button class="model-tab active" role="tab" aria-selected="true" data-model="scout">CY-01 · SCOUT</button>
+          <button class="model-tab" role="tab" aria-selected="false" data-model="guardian">CY-02 · GUARDIAN</button>
+          <button class="model-tab" role="tab" aria-selected="false" data-model="nexus">CY-03 · NEXUS</button>
+        </div>
+        <div class="model-detail">
+          <div>
+            <p class="eyebrow" id="modelCode">CY-01 · SCOUT</p>
+            <h3 id="modelName">Built to explore</h3>
+            <p id="modelDesc">Light, fast and quiet. Scout is made for rescue teams, field research and anyone who needs to move first and be seen last.</p>
+            <ul class="spec-list" id="modelSpecs"></ul>
+          </div>
+          <div class="model-visual" aria-hidden="true">
+            <div class="model-badge" id="modelBadge">CY-01</div>
+            <p class="model-role" id="modelRole">RECON / RESCUE</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIVE DEMO / INTERACTIVE ===== -->
+    <section class="section container" id="demo">
+      <div class="section-head reveal">
+        <p class="eyebrow">06 — LIVE DEMO</p>
+        <h2>Try the<br><span class="accent">interface.</span></h2>
+        <p class="section-sub">Change the mode and the power. The panel responds — just like the real system would.</p>
+      </div>
+      <div class="demo-panel reveal">
+        <div class="demo-controls">
+          <p class="demo-label">OPERATING MODE</p>
+          <div class="mode-buttons" role="group" aria-label="Operating mode">
+            <button class="mode-btn active" data-mode="standard">Standard</button>
+            <button class="mode-btn" data-mode="stealth">Stealth</button>
+            <button class="mode-btn" data-mode="rescue">Rescue</button>
+          </div>
+          <label class="slider-label" for="powerSlider">POWER LEVEL — <output id="powerOutput">78%</output></label>
+          <input type="range" id="powerSlider" min="0" max="100" value="78" step="1">
+          <div class="power-bar" aria-hidden="true"><span id="powerFill" style="width:78%"></span></div>
+          <button class="btn btn-primary" id="runDiagBtn" type="button">Run Diagnostics</button>
+        </div>
+        <div class="demo-readout" aria-live="polite">
+          <p class="demo-label">SYSTEM READOUT</p>
+          <h3 id="modeTitle">Standard Mode</h3>
+          <p id="modeDesc">Balanced power, full sensors, everyday use. Ready for anything, optimised for nothing in particular — on purpose.</p>
+          <div class="readout-grid">
+            <div><span>Speed</span><strong id="readSpeed">100%</strong></div>
+            <div><span>Visibility</span><strong id="readVisibility">Normal</strong></div>
+            <div><span>Sensors</span><strong id="readSensors">Full</strong></div>
+            <div><span>Power draw</span><strong id="readDraw">78 W</strong></div>
+          </div>
+          <p class="terminal" id="terminalLog">&gt; system ready. awaiting command…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TECHFEST CTA ===== -->
+    <section class="section container" id="techfest">
+      <div class="cta-box reveal">
+        <p class="eyebrow">TECHFEST 2026–27 • IIT BOMBAY</p>
+        <h2>The future is<br><span class="accent">16–18 December 2026.</span></h2>
+        <p>See the ideas behind this page in person — competitions, workshops, lectures and the International AI Conference at Asia's largest science and technology festival.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://techfest.org" target="_blank" rel="noopener">Visit techfest.org →</a>
+          <a class="btn btn-ghost" href="#top">Back to top</a>
+        </div>
+        <p class="fineprint">Festival name, dates and venue are as listed for Techfest 2026–27. This landing page is a student design concept for the Web Development task.</p>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="section container">
+      <div class="newsletter reveal">
+        <div>
+          <h3>Get the build notes</h3>
+          <p>One email when this concept gets its next upgrade. No spam, no tracking.</p>
+        </div>
+        <form id="newsletterForm" novalidate>
+          <label class="visually-hidden" for="emailInput">Email address</label>
+          <input type="email" id="emailInput" name="email" placeholder="you@college.edu" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">Notify me</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top">CYBORG<span class="logo-slash">//</span><span class="logo-sub">2099</span></a>
+      <p>Designed and built as a responsive landing-page concept for Techfest Web Development Task 1. No real device is sold or claimed here.</p>
+      <p class="footer-meta">HTML • CSS • JavaScript &nbsp;|&nbsp; <span id="year">2026</span> &nbsp;|&nbsp; <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
